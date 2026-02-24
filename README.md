@@ -87,37 +87,34 @@ Computer Science Degree
 
 **🌟 Main Repositories**
 
-<div width="100%" align="center">
-  <a href="https://github.com/NeRo0128/intelligraph-observatory" align="left">
-    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=intelligraph-observatory&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-  <a href="https://github.com/NeRo0128/git-collab-orchestrator" align="right">
-    <img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=git-collab-orchestrator&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-</div>
+- [**IntelliGraph Observatory**](https://github.com/NeRo0128/intelligraph-observatory)
+  
+  `Python` · `Neo4j` · `PostgreSQL` · `ML` · `LLM`
+  
+  AI-powered knowledge graph recommendation system with graph migration and explainable recommendations.
 
-<br /><br /><br /><br /><br /><br />
+- [**Git Collab Orchestrator**](https://github.com/NeRo0128/git-collab-orchestrator)
+  
+  `JavaScript` · `CLI` · `AI Agents` · `Git`
+  
+  CLI to orchestrate multiple AI agents in parallel over a Git project workflow.
 
 **💡 Additional Projects**
 
-<div width="100%" align="center">
-  <a href="https://github.com/NeRo0128/docuchat-zero" align="left">
-    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=docuchat-zero&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-  <a href="https://github.com/NeRo0128/second-brain" align="right">
-    <img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=second-brain&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-</div>
+- [**DocuChat Zero**](https://github.com/NeRo0128/docuchat-zero)
+  
+  `Python` · `NLP` · `Docs`
+  
+  Conversational interface for documentation workflows.
 
-<br /><br /><br /><br /><br /><br />
+- [**XML Document Indexer**](https://github.com/NeRo0128/xml-document-indexer)
+  
+  `Flask` · `lxml` · `Whoosh`
+  
+  XML document indexing and search system.
 
-<div width="100%" align="center">
-  <a href="https://github.com/NeRo0128/xml-document-indexer" align="left">
-    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=xml-document-indexer&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-  <a href="https://github.com/NeRo0128/logcore" align="right">
-    <img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=logcore&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-</div>
-
-<br /><br /><br /><br /><br /><br />
+- [**Logcore**](https://github.com/NeRo0128/logcore)
+  
+  `Go` · `Backend`
+  
+  Lightweight backend utility project focused on logging/core services.
