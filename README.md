@@ -101,11 +101,22 @@ Computer Science Degree
 **💡 Additional Projects**
 
 <div width="100%" align="center">
-  <a href="https://github.com/NeRo0128/cv_generator" align="left">
-    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=cv_generator&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
+  <a href="https://github.com/NeRo0128/docuchat-zero" align="left">
+    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=docuchat-zero&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
   </a>
   <a href="https://github.com/NeRo0128/second-brain" align="right">
     <img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=second-brain&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
+  </a>
+</div>
+
+<br /><br /><br /><br /><br /><br />
+
+<div width="100%" align="center">
+  <a href="https://github.com/NeRo0128/xml-document-indexer" align="left">
+    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=xml-document-indexer&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
+  </a>
+  <a href="https://github.com/NeRo0128/logcore" align="right">
+    <img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=NeRo0128&repo=logcore&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" />
   </a>
 </div>
 
