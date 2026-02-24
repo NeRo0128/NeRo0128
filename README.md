@@ -1,4 +1,4 @@
-![Banner](./images/banner_400.png)
+![Banner](./images/banner.png)
 
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name  Rodolfo Castillo vega
 ==============================================================================================================================================
@@ -73,9 +73,15 @@ Computer Science Degree
 
 ### 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NeRo0128&show_icons=true&title_color=ffffff&text_color=14b8a6&icon_color=ffffff&bg_color=1c1917&hide_border=true)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NeRo0128&theme=github_dark" alt="GitHub Profile Details" />
+</p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NeRo0128&layout=compact&title_color=ffffff&text_color=14b8a6&bg_color=1c1917&hide_border=true)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NeRo0128&theme=github_dark" alt="GitHub Stats" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NeRo0128&theme=github_dark" alt="Top Languages by Repo" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NeRo0128&theme=github_dark" alt="Top Languages by Commit" width="32%" />
+</p>
 
 ### 📊 Featured Projects
 
